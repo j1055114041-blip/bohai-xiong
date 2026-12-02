@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4f0"><title>Marangoni Paris — Visual Identity</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap');
+:root{--paper:#f5f4f0;--ink:#191a18;--muted:#777870;--line:#d5d4ce;--lime:#d8f36a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Noto Sans SC',sans-serif}.wrap{max-width:1380px;padding:0 6vw;margin:auto}a{color:inherit;text-decoration:none}
+header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:12px}.brand{font-weight:700;letter-spacing:.08em}.brand small{font:10px 'DM Mono',monospace;color:var(--muted);margin-left:12px}.nav{display:flex;gap:28px;color:#66675f}.nav a:hover{color:#111}.mono{font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:72px 0 42px;display:grid;grid-template-columns:1fr 330px;gap:40px;align-items:end}.eyebrow{display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:28px;height:1px;background:#888980}.hero h1{font-size:clamp(42px,7vw,88px);line-height:1.02;letter-spacing:-.075em;font-weight:500;margin:25px 0 13px;max-width:850px}.hero h1 span{font-family:Georgia,serif;font-style:italic;font-weight:400}.subtitle{font-size:14px;color:#66675f;line-height:1.8}
+.account{display:block;align-self:end}.account img{display:block;width:100%;height:auto}.account-caption{display:flex;justify-content:space-between;align-items:center;padding-top:10px;font-size:11px}.account-caption span{color:var(--muted)}.account-caption b{font-weight:500}.account-caption i{font-style:normal;font-size:16px}
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch;padding:24px 0 60px}.feature img{width:100%;height:100%;min-height:300px;max-height:500px;object-fit:cover;display:block}.feature-copy{background:#e8e7e1;padding:clamp(22px,4vw,52px);display:flex;flex-direction:column;justify-content:space-between;min-height:300px}.feature-copy .number{font:10px 'DM Mono',monospace;color:var(--muted)}.feature-copy h2{font-size:clamp(26px,4vw,48px);letter-spacing:-.055em;line-height:1.1;font-weight:500;margin:36px 0 18px}.feature-copy p{font-size:13px;line-height:1.8;color:#66675f;margin:0;max-width:390px}.insta-link{display:inline-flex;align-self:flex-start;align-items:center;gap:12px;background:var(--lime);padding:13px 17px;border-radius:30px;font-size:11px;margin-top:26px;transition:transform .2s}.insta-link:hover{transform:translateY(-2px)}.insta-link b{font-size:16px;font-weight:400}
+.section-head{border-top:1px solid var(--ink);display:flex;justify-content:space-between;padding:15px 0 20px}.section-head strong{font-size:12px;font-weight:600}.grids{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:22px}.grids img{width:100%;height:auto;display:block;object-fit:cover}
+.closing{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px 0 65px;align-items:stretch}.closing img{width:100%;height:380px;object-fit:cover;display:block}.closing-note{background:#111;color:#fff;padding:clamp(24px,5vw,58px);display:flex;align-items:center;justify-content:center;text-align:center}.closing-note img{height:auto;max-height:290px;width:auto;max-width:80%;object-fit:contain}
+footer{height:60px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:10px 'DM Mono',monospace}
+@media(max-width:760px){.wrap{padding:0 22px}header{height:66px}.nav{gap:17px}.hero{grid-template-columns:1fr;gap:24px;padding:55px 0 26px}.hero h1{font-size:clamp(43px,11vw,70px)}.account{max-width:420px}.feature{grid-template-columns:1fr;padding:12px 0 40px}.feature img{min-height:0;max-height:520px;aspect-ratio:1/1;object-fit:cover}.feature-copy{min-height:280px}.grids{grid-template-columns:1fr;gap:12px}.closing{grid-template-columns:1fr;padding-bottom:45px}.closing img{height:auto;max-height:500px}.closing-note{min-height:280px}footer{font-size:9px}}
+</style><style>@media(max-width:760px){.brand small,header>.mono{display:none}.nav{gap:14px}.nav a{font-size:0!important}.nav a:nth-child(1)::after{content:'01';font:10px 'DM Mono',monospace}.nav a:nth-child(2)::after{content:'02';font:10px 'DM Mono',monospace}.nav a:nth-child(3)::after{content:'03';font:10px 'DM Mono',monospace}.nav a:nth-child(4)::after{content:'04';font:10px 'DM Mono',monospace}}</style><style>.page-switcher{margin:0 0 20px;background:#eeede7;border:1px solid #deddd6;border-radius:2px;overflow:hidden}.page-index-title{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;border-bottom:1px solid #deddd6;font:9px 'DM Mono',monospace;letter-spacing:.1em;color:#818278}.page-nav{display:grid;grid-template-columns:repeat(11,minmax(0,1fr))}.page-nav a{min-width:0;padding:9px 3px 8px;text-align:center;border-right:1px solid #deddd6;color:#72736a;transition:background .18s,color .18s}.page-nav a:last-child{border-right:0}.page-nav a:hover{background:#e5e5db;color:#252720}.page-nav .step-num{display:block;width:24px;height:24px;margin:0 auto 5px;border:1px solid #bcbdb3;border-radius:50%;font:10px/22px 'DM Mono',monospace}.page-nav .step-title{display:block;font:8px 'DM Sans',Arial,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.page-nav a[aria-current=page]{color:#252720;background:#e4e7dc}.page-nav a[aria-current=page] .step-num{background:#64735d;color:#fff;border-color:#64735d;font-weight:600}@media(max-width:760px){.page-switcher{margin:0 0 17px}.page-index-title{font-size:8px}.page-nav{display:flex;overflow-x:auto;scrollbar-width:thin;scroll-behavior:smooth}.page-nav a{flex:0 0 84px;padding:8px 4px}.page-nav .step-title{font-size:9px}}@media(prefers-reduced-motion:reduce){.page-nav{scroll-behavior:auto}}</style></head>
+<body><div class="wrap"><header><a class="brand" href="portfolio.html">PORTFOLIO <small>PERSONAL PORTFOLIO</small></a><nav class="nav"><a href="portfolio.html">INTRO / 01</a><a href="page-02.html">BRAND / 02</a><a href="page-03.html">CONTENT / 03</a><a href="page-04.html">LINKEDIN / 04</a></nav><span class="mono">SELECTED PROJECT · 01</span></header>
+<div class="page-switcher"><div class="page-index-title"><span>EXPLORE THE PORTFOLIO</span><span>SWIPE OR CLICK A PAGE · 01–11 →</span></div><nav class="page-nav" aria-label="Portfolio pages"><a href="portfolio.html"><span class="step-num">01</span><span class="step-title">Intro</span></a><a href="page-02.html" aria-current="page"><span class="step-num">02</span><span class="step-title">Marangoni IG</span></a><a href="page-03.html"><span class="step-num">03</span><span class="step-title">Events</span></a><a href="page-04.html"><span class="step-num">04</span><span class="step-title">Marangoni LI</span></a><a href="page-05.html"><span class="step-num">05</span><span class="step-title">DXOMARK LI</span></a><a href="page-06.html"><span class="step-num">06</span><span class="step-title">DXOMARK IG</span></a><a href="page-07.html"><span class="step-num">07</span><span class="step-title">Weibo</span></a><a href="page-08.html"><span class="step-num">08</span><span class="step-title">WeChat</span></a><a href="page-09.html"><span class="step-num">09</span><span class="step-title">TikTok</span></a><a href="page-10.html"><span class="step-num">10</span><span class="step-title">Xiaohongshu</span></a><a href="page-11.html"><span class="step-num">11</span><span class="step-title">Shows</span></a></nav></div>
+<section class="hero"><div><div class="eyebrow mono">BRAND IDENTITY / SOCIAL CONTENT STUDY</div><h1>A Consistent<br><span>Visual Identity</span><br>for a Brand</h1><div class="subtitle">Istituto Marangoni Paris<br>A study of Istituto Marangoni Paris visual presence across social media.</div></div><a class="account" href="https://www.instagram.com/istitutomarangoni_paris/" target="_blank" rel="noopener noreferrer"><img src="portfolio-assets/marangoni-profile.png" alt="Istituto Marangoni Paris Instagram profile screenshot"><div class="account-caption"><b>@istitutomarangoni_paris</b><span>Instagram profile <i>↗</i></span></div></a></section>
+<section class="feature"><img src="portfolio-assets/marangoni-grid-01.jpg" alt="High-resolution Istituto Marangoni Paris Instagram content grid"><div class="feature-copy"><span class="number">01 / BRAND PRESENCE</span><div><h2>A consistent visual identity<br>helps a brand be recognized.</h2><p>The profile, content grid and campaign imagery work together to express Istituto Marangoni Paris across social media.</p><a class="insta-link" href="https://www.instagram.com/istitutomarangoni_paris/" target="_blank" rel="noopener noreferrer">Visit Instagram <b>↗</b></a></div></div></section>
+<div class="section-head"><strong>CONTENT · VISUAL LANGUAGE</strong><span class="mono">02 — 03</span></div><section class="grids"><img src="portfolio-assets/marangoni-grid-02.jpg" alt="High-resolution Marangoni Instagram content grid"><img src="portfolio-assets/campaign-poster.png" alt="Marangoni campaign poster"></section>
+<section class="closing"><div class="closing-note"><img src="portfolio-assets/creative-state.png" alt="Creative State of Mind brand artwork"></div><img src="portfolio-assets/marangoni-grid-03.jpg" alt="Additional Marangoni Instagram content grid"></section>
+<footer><a href="portfolio.html">← PREVIOUS PAGE</a><span>PROJECT 01 · 02 / 11</span><span>MARANGONI PARIS</span><a href="page-03.html">NEXT PAGE →</a></footer></div><script>window.addEventListener('DOMContentLoaded',()=>{const nav=document.querySelector('.page-nav');const active=nav&&nav.querySelector('[aria-current="page"]');if(nav&&active&&window.matchMedia('(max-width:760px)').matches)nav.scrollLeft=active.offsetLeft-nav.clientWidth/2+active.clientWidth/2;});</script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
